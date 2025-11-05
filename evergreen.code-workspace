@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "path": "./frontend",
+      "name": "Frontend"
+    },
+    {
+      "path": "./supabase/functions/server",
+      "name": "Backend (Deno)"
+    }
+  ],
+  "settings": {
+    "deno.enable": false
+  }
+}

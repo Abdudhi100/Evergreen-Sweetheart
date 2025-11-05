@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "lib": ["deno.ns", "dom", "dom.iterable", "esnext"]
+  },
+  "lint": {
+    "rules": {
+      "tags": ["recommended"]
+    }
+  },
+  "tasks": {
+    "dev": "deno run --allow-env --allow-net --allow-read --allow-write index.tsx",
+    "check": "deno check index.tsx"
+  },
+  "imports": {
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@^2.78.0",
+    "hono": "npm:hono@^4.10.4",
+    "hono/cors": "npm:hono/cors",
+    "hono/logger": "npm:hono/logger"
+  }
+}
